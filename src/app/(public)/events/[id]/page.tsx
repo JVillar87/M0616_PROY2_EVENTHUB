@@ -2,9 +2,9 @@
 export default async function EventDetail({
     params,
 }: {
-    params: Promise<{ id: string }>; //indica el tipo de dato
+    params: Promise<{ id: string }>; //indica el tipus de data
 }) {
-    const { id } = await params; //obtenemos parametros de ruta
+    const { id } = await params; //Obtenim l'id de l'event des de la URL
 
     return (
         <main>

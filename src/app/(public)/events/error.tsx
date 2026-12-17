@@ -9,6 +9,7 @@ export default function Error({
     return (
         <div>
             <h2>Ha ocurrido un error al cargar los eventos.</h2>
+            /*Tornar a intentar carregar la pàgina*/
             <button onClick={() => reset()}>
                 Intentar de nuevo
             </button>

@@ -9,6 +9,7 @@ export default function NavLinks() {
 
     return (
         <nav>
+            {/*Enllaç a la principal*/}
             <Link
                 href="/"
                 style={{ fontWeight: pathname === "/" ? "bold" : "normal" }}
@@ -17,7 +18,7 @@ export default function NavLinks() {
             </Link>
 
             {" | "}
-
+            {/*Enllaç a Events*/}
             <Link
                 href="/events"
                 style={{ fontWeight: pathname === "/events" ? "bold" : "normal" }}

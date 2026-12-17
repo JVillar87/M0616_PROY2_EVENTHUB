@@ -1,4 +1,4 @@
-
+// Pàgina principal del llistat d'events.
 export default function Events() {
     
     return (

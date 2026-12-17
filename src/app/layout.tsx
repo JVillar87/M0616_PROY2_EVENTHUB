@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+// Definim el títol i la descripció de la pàgina.
 export const metadata: Metadata = {
   title: "ASIAWAVE",
   description: "Projecte gestió d'events i venda d'entrades (EventHub)"
@@ -33,6 +34,7 @@ export default function RootLayout({
           <h1>EventHub - Cultura asiática</h1>
         </header>
         <NavLinks />
+        {/* Contingut de la pàgina actual */}
         {children}
       </body>
 
