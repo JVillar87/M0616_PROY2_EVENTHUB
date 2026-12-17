@@ -24,11 +24,17 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <header>
+          <h1>EventHub - Cultura asiática</h1>
+        </header>
+
         {children}
       </body>
+
     </html>
   );
 }
